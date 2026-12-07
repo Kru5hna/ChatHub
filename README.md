@@ -2,7 +2,7 @@
 
 A real-time chat application built with the MERN stack and Socket.io, enabling seamless communication with friends from anywhere in the world.
 
-🔗 **[Live Demo](https://chat-app-jm55l.sevalla.app/)**
+🔗 **[Live Demo](https://chat-hub-eosin-phi.vercel.app//)**
 
 ![ChatHub Login](./Frontend/public/img1.png)
 ![ChatHub Chat Interface](./Frontend/public/img2.png)
